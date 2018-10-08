@@ -1,1 +1,1 @@
-[[https://github.com/nordbergjohn/cppToUML/blob/master/example/png/example.png]]
+No wiki at the moment.
