@@ -1,1 +1,1 @@
-[[https://github.com/nordbergjohn/cppToUML/example/png/example.png|alt=plantuml]]
+[[https://github.com/nordbergjohn/cppToUML/example/png/example.png]]
